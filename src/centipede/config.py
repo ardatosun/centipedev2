@@ -1,0 +1,47 @@
+"""Every tuning value in one place. Changing these changes how the game feels."""
+
+from typing import Final
+
+TICKS_PER_SECOND: Final = 20
+
+TILE: Final = 20
+COLUMNS: Final = 30
+ROWS: Final = 40
+SCREEN_WIDTH: Final = COLUMNS * TILE
+SCREEN_HEIGHT: Final = ROWS * TILE
+
+BACKGROUND: Final = (25, 25, 25)
+TEXT_COLOR: Final = (255, 255, 255)
+TRANSPARENT: Final = (0, 0, 0)
+BULLET_COLOR: Final = (0, 255, 0)
+
+STARTING_MUSHROOMS: Final = 30
+STARTING_MUSHROOM_ROWS: Final = 30
+STARTING_MUSHROOM_COLUMNS: Final = 28
+MUSHROOM_HITS: Final = 3
+
+PLAYER_START: Final = (300, 700)
+PLAYER_TOP: Final = 600
+PLAYER_BOTTOM: Final = SCREEN_HEIGHT - TILE
+PLAYER_RIGHT: Final = SCREEN_WIDTH - TILE
+PLAYER_MOVE_EVERY_TICKS: Final = 3
+
+BULLET_SIZE: Final = (4, 8)
+BULLET_OFFSET: Final = (8, 6)
+BULLET_SPEED: Final = 20
+
+CENTIPEDE_LENGTH: Final = 12
+CENTIPEDE_TURN_TICKS: Final = 2
+
+SPIDER_SPAWN_ODDS: Final = 500
+SPIDER_SPEED_X: Final = 10
+SPIDER_SPEED_Y: Final = 5
+SPIDER_LEG_TICKS: Final = (5, 10)
+
+BOMB_SPAWN_ODDS: Final = 10
+BOMB_SPEED: Final = 10
+
+SEGMENT_POINTS: Final = 10
+MUSHROOM_POINTS: Final = 3
+SPIDER_POINTS: Final = 50
+BOMB_POINTS: Final = 30
